@@ -1,0 +1,51 @@
+#METHOD url
+#content-type:application/json
+#authorization
+#{json data}
+###
+POST http://127.0.0.1:8000/add/
+Content-Type: application/json
+
+{
+    "num1":10,
+    "num2":20
+}
+###
+POST http://127.0.0.1:8000/multiply/
+Content-Type: application/json
+
+{
+    "num1":200,
+    "num2":100
+}
+###
+POST http://127.0.0.1:8000/sub/
+Content-Type: application/json
+
+{
+    "num1":25,
+    "num2":10
+}
+###
+POST http://127.0.0.1:8000/div/
+Content-Type: application/json
+
+{
+    "num1":25,
+    "num2":10
+}
+###
+POST http://127.0.0.1:8000/cube/
+Content-Type: application/json
+
+{
+    "num":25
+}
+###
+POST  http://127.0.0.1:8000/fact/
+Content-Type: application/json
+
+{
+    "num":5,
+    "fact":1
+}
